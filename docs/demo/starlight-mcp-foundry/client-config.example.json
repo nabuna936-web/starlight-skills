@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "starlight-demo": {
+      "command": "python",
+      "args": [
+        "/absolute/path/to/server.py"
+      ]
+    }
+  }
+}

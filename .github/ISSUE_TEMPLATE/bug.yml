@@ -1,0 +1,11 @@
+name: 可复现问题
+description: 提供合成样本与触发步骤
+title: "[Bug] "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Skill名称、版本、环境、复现步骤、预期与实际结果
+      description: 不上传私人文件或凭据，提供最小合成样本。
+    validations:
+      required: true

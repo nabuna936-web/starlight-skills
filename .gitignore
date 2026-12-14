@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.zip
+.env*
+auth.json
+outputs/
+new-report/
+new-demo/

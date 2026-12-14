@@ -1,0 +1,13 @@
+name: Skill 定制或安装咨询
+description: 说明实际问题，咨询不产生订单
+title: "[服务咨询] "
+body:
+  - type: markdown
+    attributes:
+      value: 使用合成样本，不上传密码、API Key或客户资料。免费使用无需关注或付款，服务范围与报价另行确认。
+  - type: textarea
+    id: need
+    attributes:
+      label: 当前流程、输入输出与需要解决的问题
+    validations:
+      required: true

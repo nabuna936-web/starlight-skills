@@ -1,0 +1,113 @@
+[
+  {
+    "slug": "starlight-web-studio",
+    "title": "星见网页工坊",
+    "category": "frontend-design",
+    "feature": "轻量漫画边框、可切换中性主题、中文内容驱动、联系入口不伪造。",
+    "limits": "模板生成器不包含任意框架迁移、后端或自动部署。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": []
+  },
+  {
+    "slug": "starlight-browser-proof",
+    "title": "星见网页实测台",
+    "category": "webapp-testing",
+    "feature": "计划默认不执行，失败停止、桌面与移动截图分开、不会把未运行写成通过。",
+    "limits": "没有内置启动服务器、跨浏览器矩阵或登录凭证管理。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": [
+      "playwright==1.66.0"
+    ]
+  },
+  {
+    "slug": "starlight-sheet-lab",
+    "title": "星见表格实验室",
+    "category": "xlsx",
+    "feature": "输入文本防公式注入、公式显式声明、未重算单独标记、人民币口径由用户确认。",
+    "limits": "助手不包含Excel计算引擎，不支持宏工作簿或完整历史版本比较。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": [
+      "openpyxl==3.1.5"
+    ]
+  },
+  {
+    "slug": "starlight-pdf-desk",
+    "title": "星见PDF资料台",
+    "category": "pdf",
+    "feature": "页码轨迹、空文字页提示、中文PDF生成、原文件不覆盖。",
+    "limits": "助手没有OCR、表单填充、表格识别或密码破解；需要时按实际工具补充。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": [
+      "pypdf==7.4.0",
+      "reportlab==5.1.3"
+    ]
+  },
+  {
+    "slug": "starlight-word-desk",
+    "title": "星见Word文档台",
+    "category": "docx",
+    "feature": "中文交付核对、跨文本运行替换不静默破坏格式、正文内容与视觉检查分开。",
+    "limits": "助手不处理修订、批注、复杂页眉页脚或模板的无损往返。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": [
+      "python-docx==1.2.0"
+    ]
+  },
+  {
+    "slug": "starlight-slide-stage",
+    "title": "星见演示舞台",
+    "category": "pptx",
+    "feature": "中性/星见/樱色主题、原生可编辑元素、逐页来源、讲者备注、长文字风险提示。",
+    "limits": "助手不提供PowerPoint渲染、任意模板保真或自动图片版权授权。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": [
+      "python-pptx==1.0.2"
+    ]
+  },
+  {
+    "slug": "starlight-mcp-foundry",
+    "title": "星见MCP铸造台",
+    "category": "mcp-builder",
+    "feature": "零依赖本地目录搜索起点、输入上限、结果有界、不会自动改客户端或创建密钥。",
+    "limits": "起点只实现stdio核心方法，不是完整SDK，不包含HTTP传输、OAuth或任意服务适配。",
+    "reference": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
+    "reference_repo": "anthropics/skills",
+    "dependencies": []
+  },
+  {
+    "slug": "starlight-bug-detective",
+    "title": "星见故障侦探",
+    "category": "systematic-debugging",
+    "feature": "假设逐条挂证据、未执行实验不冒充通过、交接清单适合中文协作。",
+    "limits": "记录助手本身不运行测试或自动找到根因，不提供系统监控代理。",
+    "reference": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+    "reference_repo": "obra/superpowers",
+    "dependencies": []
+  },
+  {
+    "slug": "starlight-voice-editor",
+    "title": "星见文字编辑室",
+    "category": "humanizer",
+    "feature": "中英文事实护栏、原文与改稿数字/引用/链接对照，不出售所谓AI检测绕过。",
+    "limits": "规则提示不是AI检测器，不能自动核实观点、事实、人名或法律后果。",
+    "reference": "https://github.com/blader/humanizer/blob/main/SKILL.md",
+    "reference_repo": "blader/humanizer",
+    "dependencies": []
+  },
+  {
+    "slug": "starlight-research-radar",
+    "title": "星见近期研究雷达",
+    "category": "last30days",
+    "feature": "中文证据星图、去追踪参数去重、过期/未知/未来日期分开、不把讨论热度当销量。",
+    "limits": "证据整理器不自动联网，不含付费社交平台抓取或全部平台覆盖；检索由代理现有工具执行。",
+    "reference": "https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md",
+    "reference_repo": "mvanhorn/last30days-skill",
+    "dependencies": []
+  }
+]

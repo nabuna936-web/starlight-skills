@@ -1,0 +1,14 @@
+{
+  "url": "http://127.0.0.1:8765",
+  "steps": [
+    {
+      "action": "assert_title",
+      "value": "把重复办公，变成清晰流程"
+    },
+    {
+      "action": "assert_role",
+      "role": "link",
+      "name": "查看功能"
+    }
+  ]
+}

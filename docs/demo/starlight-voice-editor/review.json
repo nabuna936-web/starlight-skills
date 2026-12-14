@@ -1,0 +1,14 @@
+{
+  "style_flags": [
+    {
+      "kind": "optional_style_review",
+      "offset": 0,
+      "text": "值得注意的是",
+      "reason": "检查是否能换成具体动作或事实；不自动删除"
+    }
+  ],
+  "protected_changes": [],
+  "revision_provided": true,
+  "ready_for_human_review": true,
+  "fact_check_performed": false
+}

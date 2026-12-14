@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-15",
+  "days": 30,
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://example.com/release",
+      "title": "合成工具发布记录",
+      "published_on": "2026-12-10",
+      "excerpt": "合成示例：工具增加导出功能。"
+    },
+    {
+      "id": "s2",
+      "url": "https://example.org/discussion",
+      "title": "合成用户讨论",
+      "published_on": null,
+      "excerpt": "合成示例：讨论希望改善导出。"
+    }
+  ],
+  "claims": [
+    {
+      "text": "示例来源记录了新增导出功能，讨论发布时间尚待核实。",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    }
+  ]
+}

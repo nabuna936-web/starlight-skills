@@ -1,0 +1,25 @@
+{
+  "symptom": "合成案例：金额被重复汇总",
+  "reproduction": "对同一累计快照读取两次后观察结果。",
+  "observations": [
+    {
+      "id": "o1",
+      "description": "同一请求ID出现两次，累计值相同"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "h1",
+      "claim": "把累计快照误当作新增量",
+      "evidence_ids": [
+        "o1"
+      ],
+      "experiment": {
+        "action": "比较去重前后合成样本",
+        "observed": "去重后不再翻倍",
+        "result": "supports"
+      }
+    }
+  ],
+  "root_cause_id": "h1"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "starlight-demo",
+  "catalog": [
+    {
+      "name": "资料核对",
+      "type": "workflow"
+    },
+    {
+      "name": "报价核对",
+      "type": "workflow"
+    },
+    {
+      "name": "文档交付",
+      "type": "workflow"
+    }
+  ]
+}

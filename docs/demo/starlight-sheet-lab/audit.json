@@ -1,0 +1,15 @@
+{
+  "sheets": [
+    "合成销量"
+  ],
+  "formulas": [
+    [
+      "合成销量",
+      "B4",
+      "=SUM(B2:B3)",
+      "not_computed"
+    ]
+  ],
+  "existing_errors": [],
+  "calculation": "not_computed; open in a spreadsheet engine and verify before delivery"
+}
